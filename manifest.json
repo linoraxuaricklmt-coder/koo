@@ -1,0 +1,16 @@
+{
+  "name": "iVualt · คลังส่วนตัว",
+  "short_name": "iVualt",
+  "lang": "th",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#0A0B0F",
+  "background_color": "#0A0B0F",
+  "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }],
+  "shortcuts": [
+    { "name": "ค้นหาในคลัง", "url": "./?action=search" },
+    { "name": "เพิ่มรายการ", "url": "./?action=new" }
+  ]
+}
